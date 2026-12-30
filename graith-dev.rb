@@ -5,13 +5,13 @@
 class GraithDev < Formula
   desc "Terminal session manager for AI coding agents (dev build)"
   homepage "https://github.com/d0ugal/graith"
-  version "0.73.35-dev.1798626716"
+  version "0.73.36-dev.1798647779"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/d0ugal/graith/releases/download/dev/graith-dev_0.73.35-dev.1798626716_darwin_arm64.tar.gz"
-      sha256 "d2f7755b6dcb03b030fb73e31d535ceb88a05e159fc5df0ab993de340c23466c"
+      url "https://github.com/d0ugal/graith/releases/download/dev/graith-dev_0.73.36-dev.1798647779_darwin_arm64.tar.gz"
+      sha256 "7948344f6f2a53f5419c4c5e6453a34e5e3fd2969597f5868af3f46e71193637"
     else
       odie "graith-dev supports only Apple Silicon on macOS"
     end
@@ -19,11 +19,11 @@ class GraithDev < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/d0ugal/graith/releases/download/dev/graith-dev_0.73.35-dev.1798626716_linux_amd64.tar.gz"
-      sha256 "0b932daa4ffd39951531c5fd775f7495c126781199a9e591d85b1f0838d7e7aa"
+      url "https://github.com/d0ugal/graith/releases/download/dev/graith-dev_0.73.36-dev.1798647779_linux_amd64.tar.gz"
+      sha256 "9bc72f4c17c0a4203a614041d70e48e7dc3e7fe0fbc4648b2caaf07d866f7b45"
     elsif Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/d0ugal/graith/releases/download/dev/graith-dev_0.73.35-dev.1798626716_linux_arm64.tar.gz"
-      sha256 "c07304d153e0fcd5ae4e3cc260f60dbcebe3db371a7af06ac435d6b2a97e38da"
+      url "https://github.com/d0ugal/graith/releases/download/dev/graith-dev_0.73.36-dev.1798647779_linux_arm64.tar.gz"
+      sha256 "9c2ef6b721a4acdbdd60fb6035cc1beaf3bf0b276ea98fa591a4b0f5572aacc4"
     else
       odie "graith-dev supports only Linux amd64/arm64"
     end
